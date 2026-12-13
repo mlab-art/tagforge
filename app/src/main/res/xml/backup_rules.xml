@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude encrypted Wi-Fi vault and Android Keystore secrets from cloud backup -->
+    <exclude domain="database" path="tagforge.db" />
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

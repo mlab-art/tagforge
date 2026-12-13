@@ -1,0 +1,31 @@
+# Android / Gradle build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+app/build/
+.gradle/
+.gradle-home/
+.kotlin/
+release/
+github-release-assets/
+
+# Signing keys & local secrets (NEVER commit!)
+keystore/
+keystore.properties
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.bak
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+captures/
+.cxx/
+.externalNativeBuild/

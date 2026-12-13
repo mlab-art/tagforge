@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Deep Obsidian-Blue subtle glass tile for Wi-Fi / vCard / Scenarios / Footer -->
+    <gradient
+        android:angle="270"
+        android:startColor="#CC0B162C"
+        android:endColor="#CC040812"
+        android:type="linear" />
+    <corners android:radius="18dp" />
+    <stroke
+        android:width="0.9dp"
+        android:color="#383B82F6" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TagForge</string>
+    <string name="widget_name">TagForge — NFC Панель</string>
+    <string name="widget_description">Сканер, запись Wi-Fi и визиток, стирание меток и сценарии в одно касание</string>
+    <string name="hce_service_description">TagForge — Передача касанием (NFC NDEF)</string>
+    <string name="hce_aid_group_description">TagForge NFC Touch Share (Type 4 NDEF)</string>
+</resources>
